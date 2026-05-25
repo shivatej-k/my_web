@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>my portfolio</title>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+		<style>
+
+			body{
+				margin:0px;
+				background-color:black;
+				overflow-x:hidden;
+			}
+			header{
+			background-color:black;
+			height:100px;
+			width:66%;
+			margin-left:566px;
+			margin-bottom:-100px;
+			position:sticky;
+			z-index:9999;
+			top:0;
+			}
+
+			.main-logo{
+			margin-left:-7px;
+			padding-top:30px;
+
+			}
+
+			.sub-logo{
+   			 padding:15px;
+   			 width:35px;                  
+   			 border-radius:28px;
+   			 background-color:orange;
+   			 display:inline-flex;         
+    			align-items:center;
+    			gap:10px;                    
+    			margin-left:107px;
+    			transition:0.5s;
+    			color:#000000;
+    			overflow:hidden;
+			cursor:pointer;             
+			}
+			
+			.sub-logo:hover{
+   			 width:130px;
+			}
+
+			.sub-logo h3{
+    			opacity:0;
+    			margin:0;
+    			white-space:nowrap;
+    			transition:0.5s;
+			}
+
+			.sub-logo:hover h3{
+    			opacity:1;
+			}
+
+			.sub-logo i{
+    			min-width:20px;
+			}		
+			
+			.first-section{
+			width:100%;
+			height:830px;
+			background-color:black
+			}
+
+			.div1{
+			border-bottom: 830px solid orange;
+    			border-left: 0px solid transparent;
+    			border-right: 184px solid transparent;
+    			height: 0px;
+    			width: 17%;
+			float:left;
+			}
+		
+			.div-image{
+			margin-left:144px;
+			padding-top: 120px;
+			}
+			
+			.div-img1{
+			border-radius:20px;
+			box-shadow: -12px 6px 19px 16px black;
+			}
+
+			.div2{
+			height:500px;
+			width:40%;
+			background-color:black;
+			float:left;
+			margin-left: 411px;
+   			margin-top: 155px;
+			}
+		
+			.section1-button{
+			width:30%;
+			height:55px;
+			background-color:black;
+			border-radius:30px;
+			border:2px solid orange;
+			margin-left: 16px;
+			margin-top: 20px;
+			float:left;
+			cursor:pointer;
+			}
+			.button{
+			width:32%;
+			height:58px;
+			background-color:orange;
+			border-radius:30px;
+			margin-left: -1px;
+			margin-top: -61px;
+			float:left;
+			transition:1s;
+			}
+
+			.button:hover{
+			  width:210px;
+			opacity:1;
+			}
+
+			.second-section{
+			width:100%;
+			height:830px;
+			background-color:black;
+			}
+			.div3{
+    			height: 500px;
+    			width: 45%;
+    			float: left;
+    			background-color:black;
+    			margin-top: 29px;
+    			margin-left: 50px;
+			}
+			.divline{
+    			height: 500px;
+    			width: 2px;
+    			background-color:orange;
+    			margin-top: 50px;
+    			margin-left: 839px;
+			}
+
+			.div4{
+    			height: 500px;
+    			width: 45%;
+    			float: left;
+    			background-color:black;
+    			margin-top: -471px;
+    			margin-right: 38px;
+    			margin-left: 75px;
+			}
+
+			.container {
+  			display: grid;
+  			grid-template-columns: auto auto ;
+  			background-color: black;
+  			padding: 10px;
+  			gap:35px;
+			margin-left: 60px;
+			text-align: center;
+
+			}
+			.container div {
+  			background-color:black;
+  			border: 1px solid black;
+  			padding: 12px;
+  			font-size: 30px;
+  			text-align: center;
+  			color:white;
+			}
+			.personal{
+			font-size:10px;
+			}
+			.div5{
+			width:15%;
+			height:55px;
+			background-color:black;
+			border-radius:30px;
+			border:2px solid orange;
+			margin-left:89px;
+			margin-top: -76px;
+			float:left;
+			cursor:pointer;
+			}
+			.button2{
+			width:32%;
+			height:58px;
+			background-color:orange;
+			border-radius:30px;
+			margin-left: -1px;
+			margin-top: -61px;
+			float:left;
+			transition:1s;
+			}
+			.button2:hover{
+			  width:255px;
+			opacity:1;
+			}
+			 .third-section{
+			width:100%;
+			height:830px;
+			background-color:black;
+			margin-top: -51px;
+			}
+			.div7{
+    			height: 670px;
+    			width: 45%;
+    			float: left;
+    			background-color:black;
+    			margin-top: 100px;
+    			margin-left: 50px;
+			}
+			
+			.divline2{
+    			height: 500px;
+   			width:2px;
+    			background-color: orange;
+    			float: left;
+    			display: block;
+    			margin-left: 40px;
+    			margin-top: 188px;
+			}
+			.experience{
+			background-color:black;
+			color:white;
+			width:91%;
+			height:26%;
+			margin-left:50px;
+			margin-top:26px;
+			}
+			.logo{
+			background-color: orange;
+   			height: 43px;
+    			width: 46px;
+    			border-radius: 20px;
+    			margin: 0px;
+    			text-align: center;
+			}
+			.fourth-section{
+			width:100%;
+			height:830px;
+			 
+			}
+			.proj-div{
+			width: 85%;
+   			 margin-top: 267px;
+    			margin-left: 84%;
+    			position: relative;
+			}
+			
+			.proj-div:hover{
+			
+			opacity:1;
+			color:white;
+			
+			}
+			.project-img{
+				width: 109%;
+    				height: 230px;
+    				margin-top: -230px;
+    				position: absolute;
+				z-index:-2;
+				border-radius:12px;
+			}
+			.project-con{
+				width:100%;
+				display:grid;
+				grid-template-columns:28% 28%;
+				gap:10px;
+			}
+			.project-info{
+				width: 100.9%;
+    				background-color:black;
+    				height: 230px;
+    				opacity: 0;
+				transition:all 0.5s ease;
+				border-radius:12px;
+				text-align:center;
+				font-size:30px;
+				position:absolute;
+				top: -298px;
+				left:0;	 
+			}
+			.project-info:hover{
+				opacity:1;
+				cursor:pointer;
+				display:flex;
+				width:600px;
+				height: 500px;
+				transform:scale(1.2);
+				z-index:10;
+				margin-top:108px; 
+				border:2px solid white;
+			}
+
+			.image-info{
+			margin-top:63px;
+    			width: 230px;
+    			height: 230px;
+   			 
+			}
+			.extra-section{
+width:100%;
+background:black;
+padding-top:375px;
+padding-bottom:100px;
+}
+
+.extra-heading{
+text-align:center;
+font-size:70px;
+color:white;
+margin-bottom:70px;
+width: 1712px;
+}
+
+.extra-heading span{
+color:orange;
+}
+
+.category-title{
+color:orange;
+font-size:45px;
+margin-left:70px;
+margin-top:60px;
+margin-bottom:30px;
+font-family:Arial;
+}
+
+.gallery{
+width:92%;
+margin:auto;
+display:grid;
+gap: 60px;
+    grid-template-columns: 61% 61% 61% 61% 61%;
+    margin-left: 59px;
+}
+
+.gallery img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:20px;
+transition:0.5s;
+cursor:pointer;
+box-shadow:0 0 18px rgba(255,165,0,0.15);
+}
+
+.gallery img:hover{
+transform:scale(1.08) rotate(1deg);
+box-shadow:0 0 28px rgba(255,165,0,0.55);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.extra-heading{
+font-size:42px;
+}
+
+.category-title{
+font-size:30px;
+margin-left:25px;
+}
+
+.gallery{
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.gallery img{
+height:180px;
+}
+
+}
+			
+		</style>
+	
+	</head>
+	<body>
+
+
+		<section class="first-section"id="home">
+		<header>
+		<div class="main-logo">
+
+		<a href="#home"><div class="sub-logo">
+		<i class="fa-solid fa-house" style="font-size: 26px;"></i><h3>Home</h3>
+		</div></a>
+		<a href="#about"><div class="sub-logo">
+		<i class="fa-solid fa-user" style="font-size: 26px;"></i><h3>About</h3> </div></a>
+		<div class="sub-logo">
+		<i class="fa-solid fa-file" style="font-size: 26px;"></i><h3>Resume</h3></div>
+		<a href="#project"><div class="sub-logo">
+		<i class="fa-solid fa-robot" style="font-size: 26px;"></i><h3>Projects</h3>
+		</div></a>
+		<div class="sub-logo">
+		<i class="fa-solid fa-phone" style="font-size: 26px;"></i><h3>Contact</h3></div>
+
+		</div>
+
+		</header>
+
+			<div class="div1">
+
+			<div class="div-image">
+			<img class="div-img1" width="500" src="shiva.jpeg" ></img>
+			</div>
+			</div>
+
+
+			<div class="div2">
+			<h1 style="color:orange;font-size:60px"> -I'm Shivatej Katkar.</h1>
+			<p style=" font-size:28px; color:white">
+                        I am an Electronics & Telecommunication Engineering student with an interest in programming, electronics, and
+			robotics. I have hands-on experience in designing and implementing projects using motor controlling, interfacing
+			various sensors with microcontrollers. Seeking a challenging role to leverage technical expertise and drive
+			engineering excellence.</p>
+			<a href="#about"><div class="section1-button" >
+			<h3 style="color:white;text-align:right;margin-right:6px;"> More About Me </h3> 
+			<div class="button" >  
+			<i class="fa-solid fa-arrow-right" style="font-size: 26px; color:white;padding:11px;font-size:38px;"></i> 
+			</div>
+			</div>
+			<a/>
+			</div>
+		</section>
+
+		<section class="second-section" id="about"> 
+     <h1 style="text-align: center;color: black;font-size: 118px;margin-top: 0px;padding-top: 75px;">RESUME</h1>
+      <h1 style="text-align:center;color:white; margin-top: -183px;font-size: 65px;">ABOUT <span style="color:orange;">ME</span></h1>
+   <div class="div3">
+   <h4 style="color:white;font-size:32px;"> PERSONAL INFO :</h4>
+   <div class="container">
+     <div style="margin-left: -122px;font-size: 28px;" >Name:<span style="color:#b6adad;">Shivatej Katkar</span></div>
+     <div style="margin-right: 46px;font-size: 28px;" >Age : <span style="color:#b6adad;">23 years</span></div>
+     <div style="margin-left: -211px;font-size: 28px;" >Address :<span style="color:#b6adad;"> Satara</span></div>  
+     <div style="margin-right: -33px;font-size: 28px;" >Phone : <span style="color:#b6adad;">8766048205</span></div>
+     <div style="margin-left: -13px;font-size: 28px;" >Email : <span style="color:#b6adad;">shivatejk033@gmail.com</span></div>
+   <div style="margin-right: -4px;font-size: 28px;">Languages :<span style="color:#b6adad;"> english</span></div>
+   </div>
+   </div>
+   <div class="divline"></div>
+   <div class="div4">
+   <h4 style="color:white;font-size:32px;">MY SKILLS :</h4>
+   <div class="container">
+     <div style="margin-left: -100px;font-size: 28px;" >Embedded c</div>
+     <div style="margin-right: 46px;font-size: 28px;" > Micro Python</div>
+   <div style="margin-left: -100px;font-size: 28px;" > PCB Design</div>
+   <div style="margin-right: 46px;font-size: 28px;" > Thonny</div>
+     <div style="margin-left: -100px;font-size: 28px;" >Java</div>  
+     <div style="margin-right: 46px;font-size: 28px;" >Python </div>
+     <div style="margin-left: -100px;font-size: 28px;" > Html</div>  
+     <div style="margin-right: 46px;font-size: 28px;" >Css</div>
+ 
+   </div>
+
+   </div>
+   <a href="#about"><div class="div5" >
+   <h3 style="color:white;text-align:right;margin-right:20px;">Download Resume </h3> 
+   <div class="button2" >  
+   <i class="fa-solid fa-arrow-down" style="font-size: 26px; color:white;padding:13px;margin-left:10px;font-size:38px;"></i> 
+   </div>
+   </a> 
+  </section>
+
+
+		<section class="third-section">
+		<div class="div7" style="color:white;padding-top:10px;text-align:left;font-size:32px;">EXPERIENCE :
+		<div class="experience"><i class="fa-solid fa-briefcase logo"></i> 
+		<h7 style="font-size:22px;color:#b6adad;">Present</h7><br>
+		<h7 style="font-size:28px;margin-left:50px;" > Ultronyc Satara : Software Intern</h7><br>
+		<h7 style="font-size:22px;color:#b6adad;margin-left:50px;"> Working on a live project using PHP and MySQL with frontend. Gaining practical web development 				experience.</h7>
+		</div>
+		<div class="experience"><i class="fa-solid fa-briefcase logo"></i> 
+		<h7 style="font-size:22px;color:#b6adad;">Aug 2024-Sep 2024</h7><br>
+		<h7 style="font-size:28px;margin-left:50px;"> Amplifier Electronics : Embedded Engg.</h7><br>
+		<h7 style="font-size:22px;color:#b6adad;margin-left:50px;"> demostrated hands-on experience in developing,programming and hardware interaction.</h7>
+		</div>
+		<div class="experience"><i class="fa-solid fa-briefcase logo" ></i> 
+		<h7 style="font-size:22px;color:#b6adad;">Aug 2024-Sep 2024</h7><br>
+		<h7 style="font-size:28px;margin-left:50px;"> EV Training : Traning</h7><br>
+		<h7 style="font-size:22px;color:#b6adad;margin-left:50px;">Studied components such as batteries, motor,motor controllers and charging system.</h7>
+		</div>
+		</div>
+		<div class="divline2" ></div>
+		<div class="div7" style="color:white;padding-top:10px;text-align:left;font-size:32px;">EDUCATION :
+		<div class="experience"><i class="fa-solid fa-graduation-cap logo"></i>  
+		<h7 style="font-size:22px;color:#b6adad;">2026</h7><br>
+		<h7 style="font-size:28px;margin-left:50px;">Dnyanshree Institute Of Engineering and technology.</h7>
+		<br>
+		<h7 style="font-size:22px;margin-left:50px;color:#b6adad;"> Electronic and Telecommunication Engg.</h7>
+		</div>
+		<div class="experience"><i class="fa-solid fa-graduation-cap logo"></i>  
+		<h7 style="font-size:22px;color:#b6adad;">2021</h7><br>
+		<h7 style="font-size:28px;margin-left:50px;">Shree Hanmantrao chate Jr.college of science,satara.</h7>
+		<br>
+		<h7 style="font-size:22px;margin-left:50px;color:#b6adad;"> HSC</h7>
+		</div>
+		<div class="experience"><i class="fa-solid fa-graduation-cap logo "></i> 
+		<h7 style="font-size:22px;color:#b6adad;">2019</h7><br>
+		<h7 style="font-size:28px;margin-left:50px;">Shardashram Vidyamandir,Dadar,Mumbai.</h7><br>
+		<h7 style="font-size:22px;margin-left:50px;color:#b6adad;">SSC</h7>
+
+		</div>
+		</div>
+
+
+
+		</section>
+		
+		<section class="fourth-section" id="project"> 
+		<h1 style="text-align:center;color:white; margin-top: 70px;font-size: 65px;">MY <span style="color:orange;">PROJECTS</span></h1>
+	
+		<div class="project-con">
+
+
+		<div class="proj-div" >
+		<div class="project-info" style="transform-origin:right;" ><a style="margin-top: 13px;margin-left: 213px;">Ultra Ration</a><img class="image-info" src="ration.jpeg"  			style="margin-left: -185px;"></img></div>
+		<img class="project-img" src="project1.png"></img>
+		</div>
+
+
+
+
+		<div class="proj-div" >
+		<div class="project-info" >
+			<a style="width=100%;position: absolute;margin-left: 19%;">Chocolate Vending Machine</a>
+
+			<img class="image-info" src="chocolate.jpeg" style="margin-left: 185px;"></img>
+
+		<p style="font-size: 20px;margin-left: -395px;margin-top: 391px;">Designed an automatic chocolate vending machine using Raspberry Pi Pico W, involving Micro Python, motor  		control, coin acceptor, keypad interfacing, and system testing for automated dispensing.</p>
+		
+		</div>
+		<img class="project-img" src="project2.png"></img>
+		</div>
+		
+		<div class="proj-div" >
+		<div class="project-info" style="transform-origin:bottom;" ><a style="margin-top: 13px;margin-left: 28px;position:absolute;">Ultrosonic Navigation Stick For Blind 			People</a>
+		<img class="image-info" src="stick.jpeg"  style="margin-left:32%;"></img>
+		<p style="font-size: 20px;margin-left: -423px;margin-top: 350px;">Developed an assistive stick using PIC16F877A microcontroller. Interfaced ultrasonic sensor for obstacle 		detection,water sensor for road water detection, and light sensor with LED for visibility in dark environments.Programmed in Embedded C and tested using MPLAB IDE and 			Proteus simulation.</p>
+		</div>
+		<img class="project-img" src="project3.png"></img>
+		</div>
+		
+		<div class="proj-div" >
+		<div class="project-info" style="transform-origin:bottom;" ><a style="margin-top:5px;margin-left:217px;position:absolute;">Accounting Calculator</a>
+ 		<img class="image-info" src="calculator.jpeg" style="margin-left: 194px;"></img>
+		<p style="font-size: 20px;margin-left: -395px;margin-top: 391px;">Built a calculator for basic accounting operations using AT89C52, 4×4 keypad, and 16×2 LCD. Programmed in
+		Embedded C and tested using Keil µVision and Proteus.</p>
+		</div>
+		<img class="project-img" src="project4.png"> </img>
+		</div>
+		
+		
+		 
+		
+		<section class="extra-section">
+
+<h1 class="extra-heading">
+MY <span>HOBBIES</span>
+</h1>
+
+<!-- PAINTINGS -->
+
+<h2 class="category-title">Paintings</h2>
+
+<div class="gallery">
+
+<img src="11.jpeg">
+<img src="12.jpeg">
+<img src="13.jpeg">
+<img src="14.jpeg">
+<img src="15.jpeg">
+<img src="16.jpeg">
+<img src="17.jpeg">
+<img src="18.jpeg">
+<img src="19.jpeg">
+<img src="20.jpeg">
+
+</div>
+
+<!-- TRAVELLING -->
+
+<h2 class="category-title">Travelling</h2>
+
+<div class="gallery">
+
+<img src="travel1.jpg">
+<img src="travel2.jpg">
+<img src="travel3.jpg">
+<img src="travel4.jpg">
+<img src="travel5.jpg">
+<img src="travel6.jpg">
+<img src="travel7.jpg">
+<img src="travel8.jpg">
+<img src="travel9.jpg">
+<img src="travel10.jpg">
+
+</div>
+
+<!-- BOOKS -->
+
+<h2 class="category-title">Reading Books</h2>
+
+<div class="gallery">
+
+<img src="book1.jpg">
+<img src="book2.jpg">
+<img src="book3.jpg">
+<img src="book4.jpg">
+<img src="book5.jpg">
+<img src="book6.jpg">
+<img src="book7.jpg">
+<img src="book8.jpg">
+<img src="book9.jpg">
+<img src="book10.jpg">
+
+</div>
+
+</section>
+	</body>
+</html> 

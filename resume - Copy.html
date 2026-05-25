@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+	<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Portfolio</title>
+	 
+	<style>
+		body {
+		margin: 0;
+  		 background:#7baebf;
+		}
+
+		header{
+
+		width:100%;
+		height:100px;
+		background-color:#4d4f50;
+		}
+		h2, p {
+ 		 margin: 10px;
+		}
+
+		ul {
+ 		list-style-type: none;
+  		margin:0;
+  		padding: 0;
+  		overflow: hidden;
+		}
+
+		ul li {
+ 		float:right;
+		}
+
+		ul li a {
+  		display: block;
+  		color: white;
+		font-size:20px;
+  		text-align: center;
+  		padding: 38px 120px;
+  		text-decoration: none;
+		}
+
+		ul li a:hover {
+ 		color:#0a0a0a;
+		}
+		.title{
+  		text-align:center;
+ 		margin-bottom:30px;
+  		color:black;
+  		font-size:40px;
+		}
+
+		.section-1 {
+		width:100%;
+		padding:4% 0%;
+		margin-top:0%;
+		background-color:#7baebf;
+		display:inline-block;
+		}
+		.section-2 {
+		width:100%;
+		padding:11% 0%;
+		margin-top:-1%;
+		background-color:#7baebf;
+		display:inline-block;
+		}
+
+		
+		.div1{
+		width:45%;
+		padding:5%;
+		margin-top:5%;
+		margin-left:6%;
+		float:left;
+		color:black;
+		}
+		
+		.div2{
+		width:33%;
+		padding:3%;
+		float:left;
+		 
+		}
+		.cards{
+		display:grid;
+		grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+		gap:20px;
+		color:white;
+		
+		}
+		.card{
+  			position:relative;
+  			overflow:hidden;
+			background:#4d4f50;
+			padding:20px;border-radius:15px;
+			backdrop-filter:blur(10px);
+			transition:0.3s;
+			text-align:center;
+		}
+	 
+		.projectinfo img{
+		max-width:100%;
+		height:auto;
+		bordr-radius:10px;
+		}
+		 
+		.card:hover{
+  		transform:translateY(-8px);
+  		box-shadow:0 0 15px white;
+		}	
+		 
+		.card_project{
+			background:#4d4f50;
+			padding:10px;
+			height:50px;
+			margin-bottom:30px;
+			border-radius:15px;
+			text-align:center;
+			width:25%;
+			color:white;	
+		}
+		
+				.card_project img {
+    			display: none;
+    			max-width: 100%;
+    			height: auto;
+    			border-radius: 10px;
+		}
+
+			.card_project:hover img {
+		    display: block;
+			}
+
+		.card_project:hover {
+   		 	height: 500px;
+   		 	background-color: #4d4f50;
+   		 	border-radius: 10px;
+   		 	display: flex;
+   		 	flex-direction: column;
+   		 	justify-content: center;
+   		 	align-items: center;
+			text-align:center;
+		}
+	
+		#project_row{
+			display:flex;
+			height:40px;
+			gap:30px;
+			flex-direction:row;
+			padding-bottom:1200px;
+		}
+
+						
+				</style>
+		</head>
+		<body>
+
+<header>
+			<ul>
+ 		 	        <li><a href="#contact">contact</a></li>
+				<li><a href="#Resume">Resume</a></li>
+  				<li><a href="#about">About</a></li>
+				<li><a href="#home">Home</a></li>
+			</ul>
+</header>
+			<section class="section-1">
+			<div class="div1">
+			<h1 style="margin-left: 40%;font-size:43px;">Hello, I'm <span style="color:#3d0550;"> Shivatej Katkar</span></h1>
+                        <p  style="margin-left: 20%;margin-top:3%px ;font-size: 28px;">AI Developer | Embedded Engineer</p>
+			<p style="margin-left: 20%;margin-top:3%px ;font-size: 28px;"> E-mail : shivatejko33@gmail.com </p>
+			</div>
+			<div class="div2">
+			<img class="myimg" src="katkar.jpeg" style = "border-radius:20px  ; width: 57% ;height: 56%;" alt="group photo" usemap="#workmap" >
+
+			</div>
+			
+			</section>
+			<section class="section-2">
+			<h1 class="title">About Me</h1>
+			<p style="margin-left: 15%;margin-right: 15%;margin-top:2% ; font-size:24px">
+                        I am an Electronics & Telecommunication Engineering student with an interest in programming, electronics, and
+			robotics. I have hands-on experience in designing and implementing projects using motor controlling, interfacing
+			various sensors with microcontrollers. Seeking a challenging role to leverage technical expertise and drive
+			engineering excellence.</p>
+			</section>
+			<section style="padding: 6% 4%";>
+  			<h2 class="title">Skills</h2>
+ 			 <div class="cards">
+   			 <div class="card">Embedded c/c++</div>
+    			 <div class="card">Micro Python</div>
+   			 <div class="card">Embedded Systems</div>
+   			 <div class="card">PCB Design</div>
+ 			 </div>
+			</section>
+
+
+			<section style="padding: 6% 4%";>
+  			<h2 class="title">Projects</h2>
+  		<div class="cardrow" id="project_row">
+				
+				<div class="card_project">
+  					<h3>Driverless Car</h3>
+					  			<img  src="haar.png" height="400" width="300"></img>
+    						
+				</div>
+
+			
+
+
+				<div class="card_project">
+  					<h3>Drone AI</h3>
+  			    	</div>
+
+			<div class="card_project">
+  				<h3>Load Cell System</h3>
+  						</div>
+
+			<div class="card_project">
+  				<h3>Load Cell System</h3>
+  							</div>
+
+
+  		</div>
+			</section>
+
+				
+		</body>
+</html>
+
+
